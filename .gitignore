@@ -1,0 +1,16 @@
+# Vector Database (Too large for Github, generated at runtime)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+.env
