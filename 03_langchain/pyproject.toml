@@ -1,0 +1,32 @@
+[project]
+name = "04-producton-rag"
+version = "0.1.0"
+description = "Local-first RAG bootcamp: LCEL + LangGraph with Ollama (Qwen 2.5 7B + nomic-embed-text)"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"   # 3.12 is the safe sweet spot for LangChain as of 2026-07
+dependencies = [
+    # LangChain core
+    "langchain==0.3.15",
+    "langchain-core==0.3.31",
+    "langchain-community==0.3.15",
+
+    # Local LLM + embeddings via Ollama (replaces langchain-openai)
+    "langchain-ollama==0.2.0",
+
+    # Vector store
+    "langchain-qdrant==0.2.0",
+    "qdrant-client==1.13.2",
+
+    # LangGraph (Breakout Room #2)
+    "langgraph>=0.2.67",
+
+    # Tokenization + PDF
+    "tiktoken>=0.8.0",
+    "pymupdf==1.25.2",
+
+    # Health check (cell 9) + HTTP
+    "requests>=2.32.0",
+
+    # Tracing (optional, only needed if you set LANGCHAIN_TRACING_V2=true)
+    "langsmith>=0.3.1",
+]

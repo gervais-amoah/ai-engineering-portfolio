@@ -1,7 +1,7 @@
 [project]
-name = "evaluation"
+name = "02_agentic-routing-eval"
 version = "0.1.0"
-description = "Add your description here"
+description = "A routing agent that classifies incoming customer-service messages into one of seven departments"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -15,4 +15,5 @@ dependencies = [
     "opentelemetry-sdk>=1.27.0",
     "opentelemetry-api>=1.27.0",
     "rank-bm25>=0.2.2",
+    "ipykernel>=7.3.0",
 ]
